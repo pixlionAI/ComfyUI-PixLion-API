@@ -1,0 +1,75 @@
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+
+# IDE 相关
+.vscode/
+.idea/
+.trae/
+.windsurf/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# API 密钥配置文件（重要！不要提交真实密钥）
+config.json
+glm_config.json
+doubao_config.json
+banana2_config.json
+grok_config.json
+gemini3_config.json
+sora2_config.json
+gpt_config.json
+
+# 但保留示例配置文件
+!config.example.json
+!glm_config.example.json
+!doubao_config.example.json
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+.cache/
+dapao_user_templates.json
+data/skill_display_names.json
+
+# Open Image Prompts 数据库由节点按官方清单自动下载并校验，避免提交大体积第三方数据
+data/open_image_prompts/prompts.db.gz
+data/open_image_prompts/prompts.db.gz.part
+data/open_image_prompts/*.verified
+data/open_image_prompts/runtime/
+
+# ComfyUI 相关
+comfy_extras/
+custom_nodes_backup/
+
+# 其他
+.env
+.env.local
