@@ -69,12 +69,8 @@ PixLionAPI 是一套为 ComfyUI 设计的高质量自定义节点集合，整合
 ## 🎉26年6月11日大更新！新增RH全量模型，含全能图像全套，LLM对话全套，seedance2.0全套，V3.1全套！
 ## 价格透明，节点上直接显示价格，低价渠道也可以在节点内自由切换！
 ## 从下面地址注册账号，RH充值会员，在API界面，申请一个API密钥，RH会员可以选择钱多多版本，这样就是充多少有多少钱包余额
--------------------
-## 🥗我的Runninghub主页【邀请码：kol01-rh138】【绑定送1000算力】🥗：👉[RH注册地址（一键直达）](https://www.runninghub.cn/user-center/1843821604546498561/userPost?inviteCode=kol01-rh138)👈
--------------------
 
 ![alt text](image-2.png)
-## 🎿新增gpt和gemini修复，更换第三方供应商：👉[APIMart（一键直达）](https://apimart.ai/register?aff=Hu5VGF)👈
 ## 🦉新增优质image-2官方节点
 ## 新增即梦2.0真人模式
 ![alt text](image-1.png)
@@ -163,7 +159,7 @@ PixLionAPI 是一套为 ComfyUI 设计的高质量自定义节点集合，整合
 
 ```bash
 cd ComfyUI/custom_nodes/
-git clone https://github.com/paolaoshi/PixLion-API.git
+git clone https://github.com/pixlionAI/ComfyUI-PixLion-API.git PixLion-API
 cd PixLion-API
 pip install -r requirements.txt
 ```
