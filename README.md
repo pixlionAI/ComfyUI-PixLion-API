@@ -56,7 +56,6 @@ PixLionAPI 是一套为 ComfyUI 设计的高质量自定义节点集合，整合
 - “自动选择Skill”会额外调用一次当前LLM做确定性路由；固定选择Skill可避免该次调用。
 
 ## 🪰全系更新为妙笔AI工坊，更专注丨所以更稳定
-## 注册链接：https://api.dapaoai.com/sign-up?aff=indZ
 ### 步骤，1、进入钱包，购买兑换码，填入兑换码
 ###      2、申请API密钥，分组defult（默认的）
 ###      3、节点内填入API密钥即可
@@ -68,7 +67,7 @@ PixLionAPI 是一套为 ComfyUI 设计的高质量自定义节点集合，整合
 
 ## 🎉26年6月11日大更新！新增RH全量模型，含全能图像全套，LLM对话全套，seedance2.0全套，V3.1全套！
 ## 价格透明，节点上直接显示价格，低价渠道也可以在节点内自由切换！
-## 从下面地址注册账号，RH充值会员，在API界面，申请一个API密钥，RH会员可以选择钱多多版本，这样就是充多少有多少钱包余额
+## RH 注册后，在 API 界面申请一个 API 密钥，RH 会员可以选择钱多多版本，这样就是充多少有多少钱包余额
 
 ![alt text](image-2.png)
 ## 🦉新增优质image-2官方节点
@@ -419,12 +418,9 @@ pip install -r requirements.txt
 
 ## 📞 联系方式
 
-- **作者**：
 - **更新日期**：2025-12-4
-- **作者微信**：paolaoshiAICG
-- **GitHub**：https://github.com/paolaoshi/PixLion-API
+- **GitHub**：https://github.com/pixlionAI/ComfyUI-PixLion-API
 
-![alt text](效果图/123.png)
 ---
 
 ## 🌟 支持项目
